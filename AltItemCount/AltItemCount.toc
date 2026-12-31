@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: AltItemCount
+## Notes: Shows on item tooltips how many of that item your other characters own.
+## Author: You
+## Version: 1.0
+## SavedVariables: AltItemCountDB
+
+AltItemCount.lua
